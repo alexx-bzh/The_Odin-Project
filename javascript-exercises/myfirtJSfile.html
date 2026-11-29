@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myfirstJSfile</title>
+</head>
+<body>
+
+
+
+
+
+
+
+
+<script>
+function add7(nombre) {
+        return nombre +7; }
+
+    console.log(add7(10));
+
+function multiply(nombre1, nombre2)
+       { return nombre1*nombre2;}
+
+    console.log(multiply(2,3));
+
+function capitalize(str) {
+        return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+    }
+        // str.charAt(0).toUpperCase() : récupère le premier caractère (à l'index 0) et le met en majuscule.
+        // str.slice(1).toLowerCase() : extrait le reste de la chaîne à partir du deuxième caractère (index 1) et le met entièrement en minuscules.
+        // + : assemble les deux morceaux pour former la nouvelle chaîne.
+
+    console.log(capitalize("abcdef"));
+    console.log(capitalize("ABCDEFGH"));
+    console.log(capitalize("AbCdEFghiJ"));
+
+function lastLetter(last) {
+        return last.slice(-1);
+}
+        //last.slice(-1) coupe la chaîne en partant de la fin (-1 désigne le dernier caractère)
+        //last.at(-1) Alternative moderne
+
+    console.log(lastLetter("abcdefgh"));
+
+// Fizz buzz   
+// Write a program that takes a user’s input and prints the numbers from one to the number the user entered. However, for multiples of three print Fizz instead of the number and for the multiples of five print Buzz. For numbers which are multiples of both three and five print FizzBuzz.
+
+// Pseudocode = When a user inputs a number
+//              Loop from 1 to the entered number
+//              If the current number is divisible by 3 then print "Fizz"
+//              If the current number is divisible by 5 then print "Buzz"
+//              If the current number is divisible by 3 and 5 then print "FizzBuzz"
+//              Otherwise print the current number
+
+let answer = parseInt(prompt("Please enter the number you would like to FizzBuzz up to: ")); //When a user inputs a number
+
+for (let i = 1; i <= answer; i++) {     //Loop from 1 to the entered number
+  console.log(i);                       //We declare a variable i and assign it 1: the initial value of the variable i in our loop. The second clause, i <= answer is our condition. We want to loop until i is greater than answer. The third clause, i++, tells our loop to increment i by 1 every iteration. As a result, if the user inputs 10, this loop would print numbers 1 - 10 to the console.
+}
+
+for (let i = 1; i <= answer; i++) 
+{                                          
+  if (i % 3 === 0 && i % 5 === 0) 
+  {                                         
+    console.log("FizzBuzz");
+  }  
+  else if (i % 3 === 0)
+  {                                      
+    console.log("Fizz"); 
+  } 
+  else if (i % 5 === 0) 
+  {
+    console.log("Buzz");
+  } 
+  else 
+  {
+    console.log(i)
+  }
+}
+
+
+
+
+
+
+
+
+
+</script>    
+    
+</body>
+</html>
