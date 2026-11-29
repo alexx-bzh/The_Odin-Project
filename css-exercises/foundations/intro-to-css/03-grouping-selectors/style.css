@@ -1,0 +1,12 @@
+.me { background-color: black; color: white;
+    
+}
+
+.notme { background-color: yellow;
+    
+}
+
+.me, 
+.notme { font-size: 28px; font-family: Helvetica, 'Times New Roman', sans-serif;
+    
+}/* Add CSS Styling */
