@@ -14,7 +14,8 @@ Ce dépôt regroupe l'ensemble de mes exercices pratiques et mini-projets réali
 * 
 * **[`javascript-exercises`](./javascript-exercises)** : Exercices d'algorithmique et de logique en JavaScript (variables, fonctions, boucles, tableaux).
 * 
-* **`RockPaperScissors`** *: Jeu du Pierre-Feuille-Ciseaux développé en JavaScript.
+* **[`RockPaperScissors`](./RockPaperScissors)** : Jeu du Pierre-Feuille-Ciseaux développé en JavaScript.
+
 
 ## 🛠️ Technologies utilisées
 
